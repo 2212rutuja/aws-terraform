@@ -1,0 +1,13 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform cache
+.terraform/
+
+# Variable files
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
